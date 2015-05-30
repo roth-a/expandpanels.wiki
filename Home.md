@@ -7,4 +7,4 @@ http://wiki.lazarus.freepascal.org/TMyRollOut_and_ExpandPanel
 
 
 ## Screenshot
-[Screenshot1](http://student.physik.uni-mainz.de/~rothalex/sites/default/files/imagepicker/a/Alexander%20Roth/thumbs/expandpanels1.png)
+[Screenshot1](http://wiki.lazarus.freepascal.org/images/6/63/Expandpanels1.png)
