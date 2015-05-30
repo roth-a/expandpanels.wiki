@@ -3,7 +3,7 @@ The package contains two components. The visual TMyRollOut and the non-visual Ex
 
 ## Further information
 
-http://student.physik.uni-mainz.de/~rothalex/?q=content/expandpanels
+http://wiki.lazarus.freepascal.org/TMyRollOut_and_ExpandPanel
 
 
 ## Screenshot
